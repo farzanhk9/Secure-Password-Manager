@@ -1,2 +1,2 @@
-# Secure-Password-Manager0
+# Secure-Password-Manager
 Secure Password Manager
